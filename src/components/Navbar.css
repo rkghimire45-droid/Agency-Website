@@ -2,13 +2,19 @@ button{
     border: solid 1px;
     background-color: rgb(238, 248, 248);
     border-radius: 4px;
+    padding: 8px 8px;    
 
 }
-
+.companyLogo{
+    background-color: rgb(30, 2, 95);
+    height: fit-content;
+    width: 150px;
+}
 .navbar{
     display: flex;
     gap: 40px;
     justify-content: center;
+    align-items: center;
 }
 
 .list-items{
